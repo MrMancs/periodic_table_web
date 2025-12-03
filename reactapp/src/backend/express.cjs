@@ -95,6 +95,8 @@ const elements = [
   "livermorium",
   "tennessine",
   "oganesson",
+  "francium",
+  "radium",
 ];
 
 app.get("/periodictable", (req, res) => {
@@ -130,7 +132,7 @@ app.get("/periodictable/:element", (req, res) => {
         .then((response) => response.json())
         .then((data) => {
           fs.writeFileSync(`./JSONs/${element}.json`, JSON.stringify(data));
-          res.json(data);
+          console.log(res.json(data));
           return;
         });
     } else {
