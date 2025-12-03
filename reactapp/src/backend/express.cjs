@@ -155,5 +155,5 @@ app.get("/periodictable/:element", (req, res) => {
 const port = 3333;
 
 app.listen(port, () => {
-  console.log(`Fut ${port}`);
+  console.log(`Szerver mükszik itt: ${port}`);
 });
